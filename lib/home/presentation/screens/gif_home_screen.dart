@@ -83,10 +83,12 @@ class _GifHomeScreenState extends State<GifHomeScreen> {
               return Column(
                 children: [
                   TextFormField(
-                    decoration: const InputDecoration(
+                    decoration: InputDecoration(
                       hintText: 'Search',
                       prefixIcon: Icon(Icons.search),
-                      border: OutlineInputBorder(),
+                      border: OutlineInputBorder(
+                        borderRadius: BorderRadius.circular(16.0),
+                      ),
                     ),
                     onChanged: _search,
                   ).pad(8.0),
@@ -111,7 +113,7 @@ class _GifHomeScreenState extends State<GifHomeScreen> {
                                     child: Container(
                                       decoration: BoxDecoration(
                                         borderRadius: BorderRadius.circular(
-                                          8.0,
+                                          16.0,
                                         ),
                                         image: DecorationImage(
                                           image: NetworkImage(
